@@ -1,20 +1,17 @@
 
-<div align="center">
-  <table>
-    <tr>
-      <td width="180" align="center">
-        <img src="cat.png" width="150" alt="Profile Picture" />
-      </td>
-      <td align="left">
-        <h1>Tushar Y Nayaka</h1>
-        <p>
-          <a href="https://tusharynayaka.vercel.app">Portfolio</a> ·
-          <a href="https://in.linkedin.com/in/tushar-y-nayaka-3668ba38b">LinkedIn</a> ·
-          <a href="mailto:tusharynayaka@gmail.com">Email</a>
-        </p>
-      </td>
-    </tr>
-  </table>
+<div align="left">
+  <h1>Tushar Y Nayaka</h1>
+  <p>
+    <a href="https://tusharynayaka.vercel.app" target="_blank">
+      <img src="https://img.shields.io/badge/TYN-111111?style=for-the-badge&logo=GodotEngine&logoColor=#478CBF" alt="TYN" />
+    </a>
+    <a href="https://in.linkedin.com/in/tushar-y-nayaka-3668ba38b" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:tusharynayaka@gmail.com">
+      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+  </p>
 </div>
 
 
@@ -26,9 +23,8 @@
 const tushar = {
   location: "Bengaluru, India",
   studying: "Computer Science Engineering",
-  building: ["Heimdall", "Orbit", "Nadir"],
-  stack:    ["MERN", "Python", "LLM"],
-  hobbies:  ["competitive programming", "hackathons", "trying to solve messy problems into simple tools"],
+  stack:    ["MERN", "Python","SQL"],
+  likes:    ["competitive programming", "hackathons", "trying to solve messy problems into simple tools"],
   openTo:   ["collaboration", "open source", "internships"],
 };
 ```
