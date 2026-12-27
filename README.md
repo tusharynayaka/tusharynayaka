@@ -21,11 +21,12 @@ CSE'29 student at PES University, Bengaluru.
 
 ```ts
 const tushar = {
-  location: "Bengaluru, India",
-  studying: "Computer Science Engineering @ PES University",
-  stack:    ["C", "Python", "SQL", "React", "Node.js",  "TypeScript"],
-  likes:    ["competitive programming", "hackathons", "turning messy problems into simple tools"],
-  openTo:   ["collaboration", "open source", "internships"],
+  currently:  "learning by building",
+  alsoInto:   ["competitive programming", "hackathons"],
+  buildsWhen: "I actually need the thing",
+  debugsWith: "print statements and hope",
+  askMeAbout: ["Python", "React", "my study notes site"],
+  openTo:     ["internships", "open source"],
 };
 ```
 
