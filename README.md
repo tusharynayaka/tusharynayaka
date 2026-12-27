@@ -66,8 +66,14 @@ const tushar = {
 ## Experience
 
 <!-- - **Backend**, Project Playground (2026): Node.js/TypeScript backend workflows, git workspace isolation and async test execution pipelines. -->
-- **Developer & Technical Member**, PESOS (2026) · TEDxPESU-26 · IEEE RAS (2026) · AWSxPESU (2026). : Shipped websites for TEDxPESU-26 and PESOS
-- **Open-Source Contributor & Competitor**, GSSoC 2026 : shipped PRs to commitpulse and TheAlgorithms/Python.
+
+**Developer & Technical Member**<br>
+<sub>PESOS (2026) · TEDxPESU-26 · IEEE RAS (2026) · AWSxPESU (2026)</sub><br>
+Shipped websites for TEDxPESU-26 and PESOS
+
+**Open-Source Contributor & Competitor**<br>
+<sub>GSSoC 2026</sub><br>
+Shipped PRs to commitpulse and TheAlgorithms/Python.
 
 ---
 
